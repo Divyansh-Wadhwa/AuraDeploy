@@ -1,4 +1,4 @@
-# A.U.R.A - AI-Based Unified Response Assessment
+9ii98u76666666666666666666666666666666666666666666666666666666660555# A.U.R.A - AI-Based Unified Response Assessment
 
 A local-only, MERN-based AI interview and soft-skill assessment system that simulates real interview conversations using an AI interviewer and evaluates users objectively using machine learning-based scoring.
 
